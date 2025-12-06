@@ -1,9 +1,4 @@
 # End-to-End Deep Learning Optimization for Edge Deployment
-
-**Name:** Raman Duggal  
-**Reg No:** 12410915  
-**Course:** CAB114 - Model Optimization
-
 ## 📌 Project Overview
 This project tackles the challenges of deploying Deep Learning models on resource-constrained edge devices. We optimized a CNN model for the Fashion MNIST dataset to achieve high accuracy with minimal storage footprint.
 
